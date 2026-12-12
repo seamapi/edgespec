@@ -11,9 +11,7 @@ export default () => {
       ],
     },
     nodeArguments: ["--import=tsx"],
-    extensions: {
-      ts: "commonjs",
-    },
+    extensions: ["ts"],
     environmentVariables: {
       IS_TESTING_EDGESPEC: "true",
     },
