@@ -62,7 +62,7 @@ test("if build is initially broken, it recovers (when in watch mode)", async (t)
 
   {
     const outputUntilTestFailure = await captureOutputUntilMessage(
-      "Type `r` and press enter to rerun tests"
+      "Type `r` followed by enter to rerun tests"
     )
 
     t.true(outputUntilTestFailure.includes(`Expected ";" but found "unknown"`))
@@ -75,7 +75,7 @@ test("if build is initially broken, it recovers (when in watch mode)", async (t)
 
   {
     const outputUntilTestSuccess = await captureOutputUntilMessage(
-      "Type `r` and press enter to rerun tests"
+      "Type `r` followed by enter to rerun tests"
     )
 
     t.true(outputUntilTestSuccess.includes("1 test passed"))
